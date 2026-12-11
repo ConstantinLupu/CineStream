@@ -115,35 +115,28 @@ Aplicație de căutat filme - Proiect Final (Bootstrap)/
 
 ## 5. Instalare și rulare locală
 
-Pentru a rula proiectul pe un mediu local de dezvoltare, sunt necesare **Node.js** și **npm** instalate pe sistem.
+### Varianta 1: Din Terminal
 
-1. **Descarcă proiectul de pe GitHub:**
-   Apasă **Code → Download ZIP** și dezarhivează arhiva pe calculator (sau rulează `git clone [https://github.com/ConstantinLupu/CineStream.git](https://github.com/ConstantinLupu/CineStream.git)`).
+1. Deschide terminalul și rulează aceste 4 comenzi una după alta:
 
-2. **Deschide folderul în VS Code, pornește Terminalul și rulează pe rând:**
-
-```bash
-cd "Aplicație de căutat filme - Proiect Final (Bootstrap)"
-npm install
+Bash:  
+git clone https://github.com/ConstantinLupu/CineStream.git  
+cd CineStream  
+npm install  
 npm run dev
-```
 
-_(Notă: dacă ai folosit `git clone`, rulează `cd CineStream` în locul primei linii.)_
+2. Deschide în browser link-ul afișat în terminal: `http://localhost:5173/`
 
-3. **Accesarea aplicației în browser:**
-   Deschide adresa afișată în terminal (implicit `http://localhost:5173/`).
+### Varianta 2: Descărcare arhivă ZIP din browser
 
-4. **Configurarea cheii API în fișierul `.env` din rădăcina proiectului (opțional — fișierul `.env` este deja inclus):**
+1. Intră pe https://github.com/ConstantinLupu/CineStream, apasă butonul verde **<> Code → Download ZIP** și dezarhivează arhiva `CineStream-main.zip`.
+2. Deschide folderul dezarhivat `CineStream-main` în VS Code sau în terminal și rulează aceste 2 comenzi:
 
-```env
-VITE_TMDB_API_KEY=cheia_ta_api
-```
+Bash:  
+npm install  
+npm run dev
 
-5. **Generarea versiunii optimizate pentru producție (opțional):**
-
-```bash
-npm run build
-```
+3. Deschide în browser link-ul afișat în terminal: `http://localhost:5173/`
 
 ## 6. Mulțumiri
 
