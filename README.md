@@ -85,7 +85,7 @@ Aplicație de căutat filme - Proiect Final (Bootstrap)/
     LC.jpg                      # Portret cursant (Lupu Constantin)
     favicon.svg                 # Pictograma aplicației în tab-ul browserului
     icons.svg                   # Resurse vectoriale statice
-    src/
+  src/
     assets/                     # Resurse grafice interne ale aplicației
       hero.png
       react.svg
@@ -105,42 +105,48 @@ Aplicație de căutat filme - Proiect Final (Bootstrap)/
     App.css                     # Stiluri CSS personalizate și CSS Nesting
     index.css                   # Paleta CineStream și suprascrierea variabilelor Bootstrap (--bs-*)
     main.jsx                    # Punctul de intrare React, importul Bootstrap CSS & montarea (#root)
-    .env                        # Variabile de mediu locale (VITE_TMDB_API_KEY - ignorat de Git)
-    .gitignore                  # Exclude node_modules, dist și .env din Git
-    index.html                  # Documentul HTML5 unic al aplicației SPA
-    package.json                # Dependințele proiectului (React, Router, Bootstrap 5)
-    vite.config.js              # Configurare Vite
-    README.md                   # Documentația tehnică a proiectului
-
-  6. Instalare și rulare locală
-Pentru a rula proiectul pe un mediu local de dezvoltare, sunt necesare Node.js și npm instalate pe sistem.
-
-Instalarea dependințelor proiectului:
-
-Bash
-npm install
-
-Configurarea cheii API în fișierul .env din rădăcina proiectului:
-
-Fragment de cod
-VITE_TMDB_API_KEY=cheia_ta_api
-Pornirea serverului local de dezvoltare:
-
-Bash
-npm run dev
-
-
-Accesarea aplicației în browser:
-
-Deschide adresa afișată în terminal (implicit http://localhost:5173).
-
-Generarea versiunii optimizate pentru producție (opțional):
-
-Bash
-npm run build
-
-7. Mulțumiri
-Mulțumiri speciale trainerului Cristian Barbu și echipei IT School pentru structura clară a programului, îndrumarea constantă și sprijinul oferit pe tot parcursul cursului de Web Development.
-
-Proiect Final - IT School, Aplicație de căutat filme, promoția 2026 @ Lupu Constantin - Toate drepturile rezervate
+  .env                          # Variabile de mediu locale (VITE_TMDB_API_KEY)
+  .gitignore                    # Exclude node_modules și dist din Git
+  index.html                    # Documentul HTML5 unic al aplicației SPA
+  package.json                  # Dependințele proiectului (React, Router, Bootstrap 5)
+  vite.config.js                # Configurare Vite
+  README.md                     # Documentația tehnică a proiectului
 ```
+
+## 5. Instalare și rulare locală
+
+Pentru a rula proiectul pe un mediu local de dezvoltare, sunt necesare **Node.js** și **npm** instalate pe sistem.
+
+1. **Descarcă proiectul de pe GitHub:**
+   Apasă **Code → Download ZIP** și dezarhivează arhiva pe calculator (sau rulează `git clone [https://github.com/ConstantinLupu/CineStream.git](https://github.com/ConstantinLupu/CineStream.git)`).
+
+2. **Deschide folderul în VS Code, pornește Terminalul și rulează pe rând:**
+
+```bash
+cd "Aplicație de căutat filme - Proiect Final (Bootstrap)"
+npm install
+npm run dev
+```
+
+_(Notă: dacă ai folosit `git clone`, rulează `cd CineStream` în locul primei linii.)_
+
+3. **Accesarea aplicației în browser:**
+   Deschide adresa afișată în terminal (implicit `http://localhost:5173/`).
+
+4. **Configurarea cheii API în fișierul `.env` din rădăcina proiectului (opțional — fișierul `.env` este deja inclus):**
+
+```env
+VITE_TMDB_API_KEY=cheia_ta_api
+```
+
+5. **Generarea versiunii optimizate pentru producție (opțional):**
+
+```bash
+npm run build
+```
+
+## 6. Mulțumiri
+
+Mulțumiri speciale trainerului **Cristian Barbu** și echipei **IT School** pentru structura clară a programului, îndrumarea constantă și sprijinul oferit pe tot parcursul cursului de Web Development.
+
+Proiect Final - IT School, Aplicație de căutat filme, promoția 2026 © Lupu Constantin - Toate drepturile rezervate
