@@ -1,0 +1,406 @@
+/* ==========================================================================
+   CineStream Theme — Customizare Bootstrap 5
+   ========================================================================== */
+
+:root {
+  /* Variabile paletă cromatică CineStream */
+  --cs-bg: #f7f5f0;
+  --cs-surface: #ffffff;
+  --cs-surface-alt: #eae5dc;
+  --cs-surface-muted: #efece6;
+  --cs-primary: #365b52;
+  --cs-primary-hover: #2a4841;
+  --cs-dark: #1f3a34;
+  --cs-dark-hover: #142723;
+  --cs-accent: #c86d51;
+  --cs-accent-hover: #b25a3f;
+  --cs-accent-soft: #fdf2ef;
+  --cs-border: #e5e0d8;
+  --cs-border-strong: #dcd6cc;
+  --cs-text: #1f3a34;
+  --cs-text-body: #4a524e;
+  --cs-text-muted: #6b726e;
+
+  /* Suprascriere variabile native Bootstrap 5 */
+  --bs-body-bg: #f7f5f0;
+  --bs-body-color: #1f3a34;
+  --bs-primary: #365b52;
+  --bs-primary-rgb: 54, 91, 82;
+  --bs-secondary: #6b726e;
+  --bs-border-color: #e5e0d8;
+  --bs-link-color: #365b52;
+  --bs-link-hover-color: #c86d51;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--cs-bg);
+  color: var(--cs-text);
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ==========================================================================
+   Fundaluri & Culori Text CineStream
+   ========================================================================== */
+.bg-cs-cream {
+  background-color: var(--cs-bg) !important;
+}
+.bg-cs-surface {
+  background-color: var(--cs-surface) !important;
+}
+.bg-cs-alt {
+  background-color: var(--cs-surface-alt) !important;
+}
+.bg-cs-muted {
+  background-color: var(--cs-surface-muted) !important;
+}
+.bg-cs-primary {
+  background-color: var(--cs-primary) !important;
+}
+.bg-cs-primary-soft {
+  background-color: rgba(54, 91, 82, 0.1) !important;
+}
+.bg-cs-dark {
+  background-color: var(--cs-dark) !important;
+}
+.bg-cs-accent {
+  background-color: var(--cs-accent) !important;
+}
+.bg-cs-accent-soft {
+  background-color: var(--cs-accent-soft) !important;
+}
+.bg-cs-accent-tint {
+  background-color: rgba(200, 109, 81, 0.15) !important;
+}
+
+.text-cs-dark {
+  color: var(--cs-dark) !important;
+}
+.text-cs-primary {
+  color: var(--cs-primary) !important;
+}
+.text-cs-accent {
+  color: var(--cs-accent) !important;
+}
+.text-cs-body {
+  color: var(--cs-text-body) !important;
+}
+.text-cs-muted {
+  color: var(--cs-text-muted) !important;
+}
+.text-cs-cream {
+  color: var(--cs-bg) !important;
+}
+.text-cs-peach {
+  color: #f5b097 !important;
+}
+.text-cs-mint {
+  color: #9ad1c2 !important;
+}
+
+.border-cs {
+  border: 1px solid var(--cs-border) !important;
+}
+.border-cs-top {
+  border-top: 1px solid var(--cs-border) !important;
+}
+.border-cs-bottom {
+  border-bottom: 1px solid var(--cs-border) !important;
+}
+.border-cs-strong {
+  border: 1px solid var(--cs-border-strong) !important;
+}
+.border-cs-primary {
+  border: 1px solid var(--cs-primary) !important;
+}
+.border-cs-primary-soft {
+  border: 1px solid rgba(54, 91, 82, 0.35) !important;
+}
+.border-cs-accent-soft {
+  border: 1px solid rgba(200, 109, 81, 0.35) !important;
+}
+
+/* ==========================================================================
+   Colțuri rotunjite & Layout
+   ========================================================================== */
+.cs-rounded-xl {
+  border-radius: 0.75rem !important;
+}
+.cs-rounded-2xl {
+  border-radius: 1rem !important;
+}
+.cs-rounded-3xl {
+  border-radius: 1.5rem !important;
+}
+.cs-max-w-7xl {
+  max-width: 1280px;
+}
+.cs-max-w-6xl {
+  max-width: 1152px;
+}
+.cs-max-w-5xl {
+  max-width: 1024px;
+}
+.cs-max-w-4xl {
+  max-width: 896px;
+}
+.cs-max-w-3xl {
+  max-width: 768px;
+}
+.cs-max-w-2xl {
+  max-width: 672px;
+}
+
+/* ==========================================================================
+   Butoane personalizate peste Bootstrap
+   ========================================================================== */
+.btn-cs-primary {
+  background-color: var(--cs-primary);
+  border: 1px solid var(--cs-primary);
+  color: #ffffff;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.btn-cs-primary:hover,
+.btn-cs-primary:focus {
+  background-color: var(--cs-primary-hover);
+  border-color: var(--cs-primary-hover);
+  color: #ffffff;
+}
+
+.btn-cs-accent {
+  background-color: var(--cs-accent);
+  border: 1px solid var(--cs-accent);
+  color: #ffffff;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.btn-cs-accent:hover,
+.btn-cs-accent:focus {
+  background-color: var(--cs-accent-hover);
+  border-color: var(--cs-accent-hover);
+  color: #ffffff;
+}
+
+.btn-cs-dark {
+  background-color: var(--cs-dark);
+  border: 1px solid var(--cs-dark);
+  color: #ffffff;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.btn-cs-dark:hover,
+.btn-cs-dark:focus {
+  background-color: var(--cs-dark-hover);
+  border-color: var(--cs-dark-hover);
+  color: #ffffff;
+}
+
+.btn-cs-outline {
+  background-color: var(--cs-surface);
+  border: 1px solid var(--cs-border);
+  color: var(--cs-dark);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.btn-cs-outline:hover {
+  background-color: var(--cs-surface-alt);
+  border-color: var(--cs-border-strong);
+  color: var(--cs-dark);
+}
+
+.btn-cs-danger-soft {
+  background-color: var(--cs-surface);
+  border: 1px solid var(--cs-border);
+  color: var(--cs-accent);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.btn-cs-danger-soft:hover {
+  background-color: var(--cs-accent-soft);
+  border-color: rgba(200, 109, 81, 0.4);
+  color: var(--cs-accent-hover);
+}
+
+/* ==========================================================================
+   Navbar Sticky cu efect Translucid
+   ========================================================================== */
+.cs-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  background-color: rgba(247, 245, 240, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--cs-border);
+}
+
+.cs-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.95rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--cs-text-body);
+  transition: all 0.2s ease;
+}
+.cs-nav-link:hover {
+  background-color: var(--cs-surface-alt);
+  color: var(--cs-dark);
+}
+
+/* ==========================================================================
+   Carduri, Postere (2:3), Truncare text & Hover
+   ========================================================================== */
+.cs-card {
+  background-color: var(--cs-surface);
+  border: 1px solid var(--cs-border);
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px rgba(31, 58, 52, 0.04);
+  transition: all 0.2s ease;
+}
+.cs-card:hover {
+  box-shadow: 0 6px 16px rgba(31, 58, 52, 0.08);
+}
+
+.cs-card-interactive {
+  cursor: pointer;
+}
+.cs-card-interactive:hover {
+  border-color: var(--cs-primary) !important;
+  transform: translateY(-2px);
+}
+
+.cs-poster-ratio {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  background-color: var(--cs-surface-alt);
+  overflow: hidden;
+}
+.cs-poster-ratio img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+.cs-card:hover .cs-poster-ratio img {
+  transform: scale(1.03);
+}
+
+.cs-fav-btn {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.65rem;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 9999px;
+  border: 1px solid var(--cs-border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  transition:
+    transform 0.15s ease,
+    background-color 0.2s ease;
+  cursor: pointer;
+}
+.cs-fav-btn:hover {
+  transform: scale(1.08);
+}
+
+.cs-line-clamp-1 {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.cs-line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ==========================================================================
+   Secțiunea 4. Games (iframe responsive) & Modale
+   ========================================================================== */
+.cs-game-iframe {
+  width: 100%;
+  height: 74vh;
+  min-height: 500px;
+  border: 0;
+  border-radius: 1rem;
+  background-color: var(--cs-bg);
+}
+
+@media (min-width: 768px) {
+  .cs-game-iframe {
+    height: 78vh;
+  }
+}
+
+@media (min-width: 992px) {
+  .cs-game-iframe {
+    height: 82vh;
+  }
+}
+
+.cs-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1050;
+  background-color: rgba(31, 58, 52, 0.6);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.cs-code-block {
+  background-color: var(--cs-dark);
+  color: var(--cs-bg);
+  padding: 1rem;
+  border-radius: 0.75rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  overflow-x: auto;
+  margin-bottom: 0;
+}
+
+.cs-tree-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.3rem 0.55rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-align: left;
+  transition: background-color 0.15s ease;
+  cursor: pointer;
+}
+.cs-tree-btn:hover {
+  background-color: var(--cs-accent);
+}

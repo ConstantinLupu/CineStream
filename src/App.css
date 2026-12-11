@@ -1,0 +1,28 @@
+.counter {
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: var(--cs-primary);
+  background: rgba(54, 91, 82, 0.1);
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+
+  &:hover {
+    border-color: var(--cs-primary);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--cs-primary);
+    outline-offset: 2px;
+  }
+}
+
+#next-steps {
+  display: flex;
+  border-top: 1px solid var(--cs-border);
+
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    text-align: center;
+  }
+}
