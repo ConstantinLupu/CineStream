@@ -351,7 +351,7 @@ export const GHID_TEHNIC_DOC = {
 ├─ package.json            dependențe + scripturi dev / build / preview
 ├─ package-lock.json       versiuni exacte, reproductibil cu 'npm ci'
 ├─ vite.config.js          defineConfig({ plugins: [react()] })
-├─ .env                    VITE_TMDB_API_KEY (local, nu în Git)
+├─ .env                    VITE_TMDB_API_KEY (inclus pt. evaluare; izolat în producție)
 ├─ README.md               documentația proiectului
 ├─ public/                 servit direct din rădăcina site-ului
 │   ├─ CB.png  LC.jpg      portrete trainer / cursant
@@ -671,7 +671,7 @@ const [res1, res2] = await Promise.all([
       blocks: [
         {
           type: "p",
-          text: '• Strategia hibridă API Key: aplicația citește cu prioritate variabila VITE_TMDB_API_KEY din .env (local) sau din Environment Variables (Render), dar include și o cheie de rezervă (fallback: import.meta.env.VITE_TMDB_API_KEY || "...") astfel încât proiectul clonat de pe GitHub să funcționeze imediat local fără a obliga evaluatorul să creeze manual fișierul .env.\n• .env este exclus din Git prin .gitignore, păstrând bunele practici de versionare.\n• Linkurile externe folosesc rel="noopener noreferrer"; trailerele folosesc youtube-nocookie.com.\n• Datele din localStorage sunt citite în try/catch, iar parametrii de căutare sunt codificați cu encodeURIComponent.\n• Observație arhitecturală: deoarece aplicația este doar frontend (SPA), variabilele VITE_* sunt incluse în bundle la build — iar pentru ascunderea completă a cheii față de browser ar fi necesar un mic proxy backend.',
+          text: '• Strategia hibridă API Key: aplicația citește cu prioritate variabila VITE_TMDB_API_KEY (configurată în Environment Variables în producție pe Render și inclusă în fișierul .env din acest repository de evaluare pentru rulare locală imediată), completată de o cheie de rezervă (fallback: import.meta.env.VITE_TMDB_API_KEY || "...") în cod.\n• Strategie producție vs. evaluare (.env & .gitignore): în producție, fișierele .env sunt excluse din Git prin .gitignore și setate doar pe server; pentru acest proiect de evaluare, .env este inclus intenționat pentru pornire plug-and-play la testare.\n• Linkurile externe folosesc rel="noopener noreferrer"; trailerele folosesc youtube-nocookie.com.\n• Datele din localStorage sunt citite în try/catch, iar parametrii de căutare sunt codificați cu encodeURIComponent.\n• Observație arhitecturală: deoarece aplicația este doar frontend (SPA), variabilele VITE_* sunt incluse în bundle la build — iar pentru ascunderea completă a cheii față de browser ar fi necesar un mic proxy backend.',
         },
       ],
     },
@@ -731,9 +731,9 @@ dist/assets/index-*.js          359.01 kB │ gzip: 108.60 kB
 29. Cum este bazat grid-ul Bootstrap? — Pe 12 coloane și breakpoint-uri (sm, md, lg), folosind row-cols-* pentru carduri.
 30. Cum ai personalizat Bootstrap? — Suprascriind variabilele CSS (--bs-* și --cs-*) în :root după importul Bootstrap.
 31. Ce înseamnă mobile-first? — Pornim de la stilul pentru telefon (1 coloană) și extindem pe ecrane mai mari (md, lg).
-32. Ce este .env și prefixul VITE_? — Fișier de configurare extern; Vite expune clientului doar variabilele cu prefix VITE_, iar aplicația are și o cheie fallback pentru rulare locală fără .env.
-33. Este cheia API ascunsă utilizatorului? — Este protejată de Git prin .env/.gitignore, dar ajunge în browser; pentru secret complet ar fi nevoie de un proxy backend.
-34. Ce face .gitignore? — Exclude node_modules, dist și .env din repository-ul Git.
+32. Ce este .env și prefixul VITE_? — Fișier de configurare extern; Vite expune clientului doar variabilele cu prefix VITE_. În producție se setează pe server (Render), iar în acest repo de evaluare .env este inclus alături de o cheie fallback pentru rulare locală imediată.
+33. Este cheia API ascunsă utilizatorului? — Într-o aplicație exclusiv frontend (SPA), variabilele VITE_* ajung în bundle-ul din browser; pentru ascundere completă ar fi necesar un proxy backend.
+34. Ce face .gitignore? — Exclude din repository-ul Git folderele generate (node_modules, dist) și fișierele locale de configurare (.env.local; iar în producție și .env).
 35. Ce este package-lock.json? — Fixează versiunile exacte ale dependințelor pentru instalări identice.
 36. De ce Vite? — Pornire instantanee, HMR și build optimizat.
 37. Cum ai publicat aplicația? — Pe Render din repository-ul GitHub, cu VITE_TMDB_API_KEY în Environment Variables.
@@ -800,7 +800,7 @@ dist/assets/index-*.js          359.01 kB │ gzip: 108.60 kB
 npm run dev                      # server de dezvoltare
 npm run build                    # build de producție în dist/
 npm run preview                  # previzualizare locală a build-ului
-git ls-files .env                # trebuie să nu afișeze nimic`,
+git ls-files .env                # în producție nu apare; aici este inclus pt. evaluare`,
         },
         { type: "h3", text: "Documentații oficiale" },
         {
