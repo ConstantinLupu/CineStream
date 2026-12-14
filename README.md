@@ -3,7 +3,8 @@
 Proiect Final — Curs Web Development  
 Instituție: IT School (Promoția 2026)  
 Autor: Lupu Constantin  
-Trainer: Cristian Barbu
+Trainer: Cristian Barbu  
+**Link aplicație live:** [https://cinestream-server.onrender.com/](https://cinestream-server.onrender.com/)
 
 ## 1. Descrierea generală a proiectului
 
@@ -63,7 +64,7 @@ Aplicația a fost proiectată nu doar ca un produs funcțional de portofoliu, ci
 - Navigare între slide-uri atât prin controale vizuale, cât și din tastatură (`ArrowLeft`, `ArrowRight`, `Escape`).
 - Controale de scalare a interfeței (`Zoom In`, `Zoom Out`, `Reset 100%`) și Explorer interactiv al tuturor fișierelor proiectului (`#1` – `#17`), cu linkuri directe către documentațiile oficiale.
 
-## 3. Tehnologii, securitate și arhitectură
+## 3. Tehnologii, configurare și arhitectură
 
 - **React (Hooks & Context API — [Documentație Oficială React](https://react.dev/reference/react)):** Organizarea interfeței în componente modulare și reutilizabile (`useState`, `useEffect`, `useContext`, `createContext`).
 - **React Router ([Documentație Oficială React Router](https://reactrouter.com/)):** Configurarea declarativă a celor 7 rute SPA în afara componentei rădăcină, gestionarea rutelor dinamice (`/show/:id`) și a rutei _catch-all_ (`*` → `Page404`), plus navigarea prin `<Link>` și `useNavigate()`.
@@ -119,7 +120,8 @@ CineStream — Aplicație de căutat filme (Proiect Final)/
 
 ## 5. Instalare și rulare locală
 
-> **Notă:** Aplicația pornește imediat (_plug-and-play_) după instalarea pachetelor, fără a necesita configurări manuale suplimentare pentru cheia TMDB API.
+> **Acces direct online:** Poți testa aplicația imediat în browser, fără instalare, la [https://cinestream-server.onrender.com/](https://cinestream-server.onrender.com/).  
+> **Notă rulare locală:** Aplicația pornește imediat (_plug-and-play_) după instalarea pachetelor, fără a necesita configurări manuale suplimentare pentru cheia TMDB API.
 
 ### Varianta 1: Din Terminal
 
